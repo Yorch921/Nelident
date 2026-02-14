@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Nelident | Clínica Dental Profesional</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d4b494",
+                        "background-light": "#fcfaf7",
+                        "background-dark": "#1a1714",
+                        "neutral-dark": "#241f1b",
+                        "neutral-card": "#2a2520",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }</script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            background-color: rgba(16, 28, 34, 0.8);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased overflow-x-hidden">
+    <!-- Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-effect border-b border-primary/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3"><img alt="Clínica Dental Nelident" class="h-12 w-auto"
+                    src="{{DATA:IMAGE:IMAGE_4}}" /></div>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Inicio</a>
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Sobre Nosotros</a>
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Servicios</a>
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Contacto</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <button
+                    class="bg-primary hover:bg-primary/90 text-background-dark font-bold py-2.5 px-6 rounded-lg transition-all text-sm">
+                    Agenda tu cita
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20">
+        <div class="absolute inset-0 z-0 overflow-hidden">
+            <div
+                class="absolute inset-0 bg-gradient-to-r from-background-dark via-background-dark/80 to-transparent z-10">
+            </div>
+            <div class="w-full h-full bg-cover bg-center" data-alt="Interior of a modern high-end dental clinic"
+                style="background-image: url('{{DATA:IMAGE:IMAGE_5}}')">
+            </div>
+        </div>
+        <div class="relative z-20 max-w-7xl mx-auto px-6 w-full">
+            <div class="max-w-2xl space-y-8">
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
+                    <span class="relative flex h-2 w-2">
+                        <span
+                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                    </span>
+                    Excelencia Dental
+                </div>
+                <h2 class="text-5xl md:text-7xl font-black leading-tight tracking-tight text-white">
+                    Cuidamos tu sonrisa con <span class="text-primary">pasión</span> y dedicación
+                </h2>
+                <p class="text-lg md:text-xl text-slate-300 font-medium max-w-xl leading-relaxed">
+                    En Nelident, nos comprometemos a proporcionarte la mejor atención dental con más de 20 años de
+                    experiencia y la tecnología más avanzada del sector.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <button
+                        class="bg-primary hover:bg-primary/90 text-background-dark font-extrabold py-4 px-8 rounded-xl transition-all text-lg shadow-lg shadow-primary/20 shadow-xl">
+                        ¡Agenda tu cita ahora!
+                    </button>
+                    <button
+                        class="border border-white/20 hover:bg-white/10 text-white font-bold py-4 px-8 rounded-xl transition-all text-lg backdrop-blur-sm">
+                        Nuestros Servicios
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section class="py-24 bg-background-light dark:bg-background-dark relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1">
+                    <div class="relative group">
+                        <div
+                            class="absolute -inset-4 bg-primary/20 rounded-2xl blur-2xl transition-all group-hover:bg-primary/30">
+                        </div>
+                        <div
+                            class="relative bg-neutral-card rounded-2xl overflow-hidden border border-white/5 aspect-video md:aspect-[4/3]">
+                            <img alt="Professional dentist working with modern equipment"
+                                class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-700"
+                                data-alt="Professional dentist using modern medical tools"
+                                src="{{DATA:IMAGE:IMAGE_3}}" />
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2 space-y-6">
+                    <h3 class="text-primary font-bold uppercase tracking-widest text-sm">Sobre Nosotros</h3>
+                    <h2 class="text-4xl font-bold text-white tracking-tight">Tu dentista de confianza</h2>
+                    <p class="text-xl text-slate-300 leading-relaxed font-light">
+                        Contamos con más de <span class="text-primary font-semibold">20 años de experiencia</span>
+                        transformando vidas a través de la salud bucal.
+                    </p>
+                    <p class="text-slate-400 leading-relaxed">
+                        Nuestras nuevas instalaciones están equipadas con la última tecnología diagnóstica y
+                        terapéutica, pero mantenemos la esencia que nos define: el trato humano, la profesionalidad y
+                        los precios honestos de siempre.
+                    </p>
+                    <div class="mt-4 rounded-xl overflow-hidden border border-white/5"><img
+                            alt="Nuevas instalaciones Nelident" class="w-full h-48 object-cover"
+                            src="{{DATA:IMAGE:IMAGE_6}}" /></div>
+                    <div class="pt-6 grid grid-cols-2 gap-6 border-t border-white/5">
+                        <div class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-primary">verified_user</span>
+                            <div>
+                                <p class="text-white font-bold">Certificados</p>
+                                <p class="text-sm text-slate-500">Garantía de calidad clínica</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-primary">biotech</span>
+                            <div>
+                                <p class="text-white font-bold">Tecnología 3D</p>
+                                <p class="text-sm text-slate-500">Diagnósticos ultra precisos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Highlights Section (Destacados) -->
+    <section class="py-24 bg-neutral-dark/30 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h3 class="text-primary font-bold uppercase tracking-widest text-sm mb-4">Por qué elegirnos</h3>
+            <h2 class="text-4xl font-black text-white mb-16 tracking-tight">Descubre por qué somos tu mejor opción para
+                el cuidado dental</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div
+                    class="p-8 bg-neutral-card rounded-xl border border-white/5 hover:border-primary/40 transition-all group">
+                    <div
+                        class="size-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+                        <span
+                            class="material-symbols-outlined text-primary group-hover:text-background-dark text-3xl">workspace_premium</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Experiencia</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Más de 20 años cuidando sonrisas con dedicación y
+                        excelencia médica comprobada.</p>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="p-8 bg-neutral-card rounded-xl border border-white/5 hover:border-primary/40 transition-all group">
+                    <div
+                        class="size-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+                        <span
+                            class="material-symbols-outlined text-primary group-hover:text-background-dark text-3xl">precision_manufacturing</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Tecnología</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Contamos con las últimas innovaciones para
+                        garantizar tratamientos efectivos e indoloros.</p>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="p-8 bg-neutral-card rounded-xl border border-white/5 hover:border-primary/40 transition-all group">
+                    <div
+                        class="size-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+                        <span
+                            class="material-symbols-outlined text-primary group-hover:text-background-dark text-3xl">volunteer_activism</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Personalizado</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Trato personalizado y servicios adaptados a las
+                        necesidades únicas de cada paciente.</p>
+                </div>
+                <!-- Card 4 -->
+                <div
+                    class="p-8 bg-neutral-card rounded-xl border border-white/5 hover:border-primary/40 transition-all group">
+                    <div
+                        class="size-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+                        <span
+                            class="material-symbols-outlined text-primary group-hover:text-background-dark text-3xl">payments</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Precios Accesibles</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Ofrecemos tarifas competitivas para que la salud
+                        dental sea accesible para todos los hogares.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Stats Section -->
+    <section class="py-20 relative overflow-hidden bg-background-dark">
+        <div class="absolute inset-0 bg-primary/5 opacity-30"></div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                <div class="space-y-2">
+                    <div class="text-6xl font-black text-primary tracking-tighter">10k+</div>
+                    <div class="text-white font-bold text-lg uppercase tracking-wider">Pacientes Satisfechos</div>
+                    <div class="h-1 w-12 bg-primary mx-auto rounded-full mt-4"></div>
+                </div>
+                <div class="space-y-2">
+                    <div class="text-6xl font-black text-primary tracking-tighter">10k+</div>
+                    <div class="text-white font-bold text-lg uppercase tracking-wider">Procedimientos</div>
+                    <div class="h-1 w-12 bg-primary mx-auto rounded-full mt-4"></div>
+                </div>
+                <div class="space-y-2">
+                    <div class="text-6xl font-black text-primary tracking-tighter">2.5k+</div>
+                    <div class="text-white font-bold text-lg uppercase tracking-wider">Sonrisas Transformadas</div>
+                    <div class="h-1 w-12 bg-primary mx-auto rounded-full mt-4"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer Simple -->
+    <footer class="bg-background-dark py-12 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-3"><img alt="Nelident Logo" class="h-10 w-auto opacity-80"
+                    src="{{DATA:IMAGE:IMAGE_4}}" /></div>
+            <p class="text-slate-500 text-sm">© 2024 Nelident. Todos los derechos reservados. Tecnología y pasión
+                dental.</p>
+            <div class="flex gap-6">
+                <a class="text-slate-400 hover:text-primary transition-colors" href="#">
+                    <span class="sr-only">Facebook</span>
+                    <svg class="size-6" fill="currentColor" viewbox="0 0 24 24">
+                        <path
+                            d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z">
+                        </path>
+                    </svg>
+                </a>
+                <a class="text-slate-400 hover:text-primary transition-colors" href="#">
+                    <span class="sr-only">Instagram</span>
+                    <svg class="size-6" fill="currentColor" viewbox="0 0 24 24">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.981 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z">
+                        </path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
